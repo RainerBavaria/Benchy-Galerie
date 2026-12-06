@@ -40,7 +40,7 @@ sunlu-pla-matte-black,SUNLU,PLA,Matte Black,#000000,ja,PLA-MATTE_SUNLU_BLACK,210
 sunlu-pla-matte-white,SUNLU,PLA,Matte White,#FFFFFF,ja,PLA-MATTE_SUNLU_WHITE,210,50,2,
 sunlu-pla-mint-green,SUNLU,PLA,Mint Green,#ADEBB3,nein,PLA_SUNLU_MINTGREEN,210,50,1,
 sunlu-pla-oreo-marble,SUNLU,PLA,Oreo Marble,#C0C0C0,ja,PLA_SUNLU_OREO-MARBLE,210,50,1,
-sunlu-pla-pink-gold,SUNLU,PLA,Pink/Gold,#D29D00,ja,PLA_SUNLU_PINK/GOLD,210,50,1,
+sunlu-pla-pink-gold,SUNLU,PLA,Pink/Gold,#D29D00,ja,PLA_SUNLU_PINK:GOLD,210,50,1,
 sunlu-pla-red,SUNLU,PLA,Red,#AC3638,ja,PLA_SUNLU_RED,210,60,1,
 sunlu-pla-sage-green,SUNLU,PLA,Sage Green,#77BB41,ja,PLA_SUNLU_SAGEGREEN,210,50,1,
 sunlu-pla-silk-black,SUNLU,PLA,Silk Black,#1C1D1B,ja,PLA-SILK_SUNLU_BLACK,210,50,1,
